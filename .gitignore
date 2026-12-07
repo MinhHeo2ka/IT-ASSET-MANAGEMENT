@@ -1,0 +1,15 @@
+node_modules/
+dist/
+build/
+release/
+*.tsbuildinfo
+pgsql/
+storage/pgdata/
+storage/uploads/*
+!storage/uploads/.gitkeep
+storage/backups/*
+!storage/backups/.gitkeep
+.env
+*.log
+.DS_Store
+Thumbs.db
